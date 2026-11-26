@@ -1,5 +1,7 @@
 # Signals API — MCP server
 
+[![jiangzhangcc-glitch/signals-api-mcp MCP server](https://glama.ai/mcp/servers/jiangzhangcc-glitch/signals-api-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jiangzhangcc-glitch/signals-api-mcp)
+
 An [MCP](https://modelcontextprotocol.io) server that gives Claude / Cursor / any MCP client
 **AI signals data**: today's signals, what changed, and ranked AI models & repositories.
 
