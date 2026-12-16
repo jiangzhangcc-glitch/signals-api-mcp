@@ -136,3 +136,7 @@ The server is a single file, stdio JSON-RPC, no framework. Read a request line, 
 `-32601` rather than failing silently.
 
 MIT licensed (the server code). The data keeps its own license above.
+
+## Custom AI maps/briefs — open call
+
+We're exploring custom one-page AI maps and briefs built from the free public dataset. For the first few complete requests we'll make a free 1-page sample within 24 hours; AI-assisted, human-reviewed. Details and how to reply: https://github.com/jiangzhangcc-glitch/signals-api-mcp/issues/1
